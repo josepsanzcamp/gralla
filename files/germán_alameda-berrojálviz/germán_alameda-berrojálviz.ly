@@ -1,6 +1,6 @@
 \header {
   composers="Composición Germán Alameda"
-  poets="0 0 0"
+  poets=""
   subtitles=""
   titles="BERROJÁLVIZ Animada"
 }

@@ -1,0 +1,5 @@
+
+for i in Regular Medium SemiBold Bold; do
+    cp ../../../saltos4/code/web/lib/atkinson/fonts/AtkinsonHyperlegibleNext-$i.woff2 fonts/
+done
+cp ../../../saltos4/code/web/lib/atkinson/license.txt .

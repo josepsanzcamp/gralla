@@ -8,7 +8,15 @@ Aquest repositori conté la pàgina web de partitures online per a gralla
 # Novetats de la darrera versió
 
 - La primera versió feia servir l'entorn gràfic de SaltOS basat en jQuery UI
-- La darrera versió fa servir el nou entorn gràfic de SaltOS basat en Bootstrap
+- La segona versió feia servir l'entorn gràfic de SaltOS basat en Bootstrap
+- La darrera versió fa servir l'aspecte Material de SaltOS 4, sense llibreries externes: la partitura ocupa tota la pàgina, una barra permet escoltar totes les veus o cada pista per separat i baixar la velocitat sense canviar el to, i la portada mostra les últimes incorporacions
+
+# Com es genera la web
+
+- `make`: converteix les partitures noves (`scripts/converter.php`) i genera la web (`make -C html`)
+- `make -C html`: genera `lib/data.min.js`, `lib/index.min.css` (amb `minify`), `lib/index.min.js` (amb `terser`), les pàgines `index.*.html`, les pàgines estàtiques de `static/` per als cercadors, els sitemaps, la redirecció per idioma i el 404
+- `html/`: la plantilla, els textos de cada idioma (`html/lang/*.yaml`) i els scripts que generen la web
+- `css/`, `js/` i `lib/`: l'aspecte i el funcionament de la web, cada llibreria amb la recepta per actualitzar-la al seu `sanz.txt`
 
 # Crèdits de les partitures
 

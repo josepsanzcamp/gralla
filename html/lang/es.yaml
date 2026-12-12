@@ -1,0 +1,90 @@
+site:
+  title: __COUNT__ partituras y canciones para gralla
+  description: Ver partituras y canciones, escuchar todo o por voces, descargarse las fuentes de encore, finale, musescore, frescobaldi, lilypond, pdf, midi, mp3
+  keywords: partituras, canciones, gralla, dolçaina, encore, finale, musescore, musicxml, frescobaldi, lilypond, timidity, lame, pdf, midi, mp3
+  short: Partituras para gralla
+
+nav:
+  menu: Menú
+  search: Busca una pieza, un autor, un baile...
+  filter: Filtra colecciones
+  collections: __COUNT__ colecciones
+  language: Idioma
+  repo: Código en GitHub
+  mode:
+    auto: Modo automático
+    light: Modo claro
+    dark: Modo oscuro
+
+home:
+  title: Partituras para gralla, y para escucharlas.
+  lead: Una base documental de partituras para gralla, dolçaina e instrumentos afines. Cada pieza con la partitura, el audio completo y el audio de cada voz, para aprenderla aunque el solfeo no sea tu fuerte.
+  songs: partituras
+  collections: colecciones
+  audio: piezas con audio
+  pages: páginas
+  random: Sorpréndeme
+  search: Busca una pieza
+  continue: Sigue donde lo dejaste
+  latest: Últimas incorporaciones
+  credits: Con la ayuda de
+  thanks:
+    - Las 250 partituras iniciales de <b>gralla.skamot.com</b>, en formato Encore
+    - El <a href="https://www.ivojorda.com/partitures-per-a-gralla">Repertori per a gralles</a> de <a href="https://www.ivojorda.com">Ivó Jordà Álvarez</a>
+    - <b>Xavier Viñas</b>, en formato MuseScore y Encore
+    - <a href="https://ca.wikipedia.org/wiki/Francesc_Alexandri_i_Muchart">Cesc Alexandri</a>, en formato MusicXML
+    - El <a href="https://www.castellbisbal.cat/municipi-per-temes/3467-arxiu-municipal/difusio-publicacions-mostres-en-linia-i-recursos-dinteres/altres-publicacions-dinteres/musiques-de-castellbisbal-llibre-de-partitures-i-coreografies.html">Ayuntamiento de Castellbisbal</a>
+    - <a href="https://www.facebook.com/groups/625663541575995">Dolçainacontraltotarotare</a>, con vídeo-partituras
+    - El <a href="http://www.tradicionarius.cat/ca/partitures">Centre Artesà Tradicionarius</a>
+    - <b>Bernat-Xavier Muixench i Maspons</b>, en formato XML
+    - <a href="http://enricmontsant.blogspot.com/">Enric Montsant</a>, en formato PDF y MP3
+    - <a href="https://www.germanalameda.com/partituras/">Germán Alameda</a>
+    - <a href="http://josemanuelpenya.blogspot.com/">José Manuel Penya</a>, partituras para dolçaina
+    - <a href="https://www.dol%C3%A7ainacanyatudell.com/">Hermi Cervera i Tomàs</a>, de Dolçaina, Canya i Tudell
+    - <b>Carles Vilamasana</b> y <a href="https://www.instagram.com/andreubarril173254_/">Andreu Barril</a>, de <a href="https://www.instagram.com/lngrallera/">La Nota Grallera</a>
+    - La <a href="https://gegants.cat/recursos/repertori-per-a-gralla/">Agrupació de Colles de Geganters de Catalunya</a> y <a href="https://www.instagram.com/grallafelip.morales.7/">Felip Morales</a>
+    - <a href="https://www.martapujadas.com/">Marta Pujadas</a>, en formato PDF y MP3
+    - <a href="https://www.gorramusca.cat/">Víctor Pedrol</a>, de gorramusca.cat
+    - <b>Albert Medina</b>, para los grallers Pol y Oriol Folgado
+
+search:
+  title: __COUNT__ resultados para «__TEXT__»
+  one: 1 resultado para «__TEXT__»
+  none: Ningún resultado para «__TEXT__»
+  tab: Búsqueda
+  pages: pág.
+  audios: audios
+
+song:
+  help: Escucha primero tu voz y después todas juntas. Cada pista es una línea de la partitura, en el mismo orden. Puedes bajar la velocidad para practicar, el tono no cambia.
+  all: Todas
+  all_long: Todas las voces
+  track: Pista __NUM__, línea __NUM__ de la partitura
+  speed: Velocidad, el tono no cambia
+  pdf: Descarga el PDF
+  files: Ficheros
+  files_long: Fuentes y descargas
+  score: Partitura
+  audio: Audio y MIDI
+  zoom_out: Reduce
+  zoom_fit: Ajusta al ancho
+  zoom_in: Amplía
+  fullscreen: Pantalla completa
+  page: página __NUM__
+  types:
+    enc: Encore
+    ly: LilyPond
+    mscz: MuseScore
+    mxl: MusicXML
+    xml: MusicXML sin comprimir
+    pdf: PDF
+    midi: MIDI completo
+    midi_n: MIDI pista __NUM__
+    mp3: MP3 completo
+    mp3_n: MP3 pista __NUM__
+
+player:
+  play: Reproduce o pausa
+  replay: Vuelve a empezar
+  speed: Cambia la velocidad
+  close: Cierra

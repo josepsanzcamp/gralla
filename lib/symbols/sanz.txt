@@ -1,0 +1,19 @@
+
+# https://github.com/google/material-design-icons
+# Subset of Material Symbols Outlined with the icons of names.txt,
+# pinned to wght=400 GRAD=0 opsz=24, keeping the FILL axis
+
+base=https://github.com/google/material-design-icons/raw/master/variablefont
+font='MaterialSymbolsOutlined%5BFILL,GRAD,opsz,wght%5D'
+
+wget -O /tmp/symbols.woff2 $base/$font.woff2
+wget -O /tmp/symbols.codepoints $base/$font.codepoints
+
+while read n; do grep -m1 "^$n " /tmp/symbols.codepoints; done < names.txt > codepoints.txt
+unicodes=$(awk '{print "U+"$2}' codepoints.txt | paste -sd,)
+
+python3 -m fontTools.varLib.instancer /tmp/symbols.woff2 wght=400 GRAD=0 opsz=24 -o /tmp/symbols.ttf
+python3 -m fontTools.subset /tmp/symbols.ttf --unicodes=$unicodes --layout-features='' \
+    --flavor=woff2 --output-file=fonts/symbols.woff2
+
+rm -f /tmp/symbols.woff2 /tmp/symbols.codepoints /tmp/symbols.ttf

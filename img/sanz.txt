@@ -1,0 +1,2 @@
+
+cp ../../saltos4/code/web/img/logo_blue.svg favicon.svg

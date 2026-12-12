@@ -1,0 +1,90 @@
+site:
+  title: __COUNT__ sheet music and songs for gralla
+  description: View scores and songs, listen to everything or by voices, download sources for encore, finale, musescore, frescobaldi, lilypond, pdf, midi, mp3
+  keywords: sheet music, songs, gralla, dolçaina, encore, finale, musescore, musicxml, frescobaldi, lilypond, timidity, lame, pdf, midi, mp3
+  short: Sheet music for gralla
+
+nav:
+  menu: Menu
+  search: Search a piece, an author, a dance...
+  filter: Filter collections
+  collections: __COUNT__ collections
+  language: Language
+  repo: Code on GitHub
+  mode:
+    auto: Automatic mode
+    light: Light mode
+    dark: Dark mode
+
+home:
+  title: Sheet music for gralla, and to listen to.
+  lead: A documentary archive of sheet music for gralla, dolçaina and related instruments. Every piece with its score, the full audio and the audio of each voice, to learn it even if reading music is not your strength.
+  songs: scores
+  collections: collections
+  audio: pieces with audio
+  pages: pages
+  random: Surprise me
+  search: Search a piece
+  continue: Continue where you left off
+  latest: Latest additions
+  credits: With the help of
+  thanks:
+    - The first 250 scores from <b>gralla.skamot.com</b>, in Encore format
+    - The <a href="https://www.ivojorda.com/partitures-per-a-gralla">Repertori per a gralles</a> by <a href="https://www.ivojorda.com">Ivó Jordà Álvarez</a>
+    - <b>Xavier Viñas</b>, in MuseScore and Encore format
+    - <a href="https://ca.wikipedia.org/wiki/Francesc_Alexandri_i_Muchart">Cesc Alexandri</a>, in MusicXML format
+    - The <a href="https://www.castellbisbal.cat/municipi-per-temes/3467-arxiu-municipal/difusio-publicacions-mostres-en-linia-i-recursos-dinteres/altres-publicacions-dinteres/musiques-de-castellbisbal-llibre-de-partitures-i-coreografies.html">Castellbisbal Town Council</a>
+    - <a href="https://www.facebook.com/groups/625663541575995">Dolçainacontraltotarotare</a>, with video scores
+    - The <a href="http://www.tradicionarius.cat/ca/partitures">Centre Artesà Tradicionarius</a>
+    - <b>Bernat-Xavier Muixench i Maspons</b>, in XML format
+    - <a href="http://enricmontsant.blogspot.com/">Enric Montsant</a>, in PDF and MP3 format
+    - <a href="https://www.germanalameda.com/partituras/">Germán Alameda</a>
+    - <a href="http://josemanuelpenya.blogspot.com/">José Manuel Penya</a>, scores for dolçaina
+    - <a href="https://www.dol%C3%A7ainacanyatudell.com/">Hermi Cervera i Tomàs</a>, from Dolçaina, Canya i Tudell
+    - <b>Carles Vilamasana</b> and <a href="https://www.instagram.com/andreubarril173254_/">Andreu Barril</a>, from <a href="https://www.instagram.com/lngrallera/">La Nota Grallera</a>
+    - The <a href="https://gegants.cat/recursos/repertori-per-a-gralla/">Agrupació de Colles de Geganters de Catalunya</a> and <a href="https://www.instagram.com/grallafelip.morales.7/">Felip Morales</a>
+    - <a href="https://www.martapujadas.com/">Marta Pujadas</a>, in PDF and MP3 format
+    - <a href="https://www.gorramusca.cat/">Víctor Pedrol</a>, from gorramusca.cat
+    - <b>Albert Medina</b>, for the gralla players Pol and Oriol Folgado
+
+search:
+  title: __COUNT__ results for «__TEXT__»
+  one: 1 result for «__TEXT__»
+  none: No results for «__TEXT__»
+  tab: Search
+  pages: pp.
+  audios: audios
+
+song:
+  help: Listen to your voice first and then to all of them together. Each track is a line of the score, in the same order. You can lower the speed to practice, the pitch does not change.
+  all: All
+  all_long: All voices
+  track: Track __NUM__, line __NUM__ of the score
+  speed: Speed, the pitch does not change
+  pdf: Download the PDF
+  files: Files
+  files_long: Sources and downloads
+  score: Score
+  audio: Audio and MIDI
+  zoom_out: Zoom out
+  zoom_fit: Fit to width
+  zoom_in: Zoom in
+  fullscreen: Full screen
+  page: page __NUM__
+  types:
+    enc: Encore
+    ly: LilyPond
+    mscz: MuseScore
+    mxl: MusicXML
+    xml: Uncompressed MusicXML
+    pdf: PDF
+    midi: Full MIDI
+    midi_n: MIDI track __NUM__
+    mp3: Full MP3
+    mp3_n: MP3 track __NUM__
+
+player:
+  play: Play or pause
+  replay: Start again
+  speed: Change the speed
+  close: Close

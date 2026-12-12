@@ -1,0 +1,4 @@
+
+cp ../../../saltos4/code/web/css/material/tokens.css tokens.css
+awk '/^\[data-md-theme="blue"\] \{/{f=1} /^\[data-md-mode="dark"\],$/{g=1} (f||g){print} /^}/{if(f||g){print ""}; f=0; g=0}' \
+    ../../../saltos4/code/web/css/material/themes.css > theme.css
