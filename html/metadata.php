@@ -4,6 +4,9 @@ function metadata($file)
 {
     // PREPARE DATA
     $buffer = file_get_contents($file);
+    if ($buffer === false || trim($buffer) === '') {
+        throw new RuntimeException("Missing or empty song: $file");
+    }
     $pos = strpos($buffer, "\\header {");
     $pos2 = strpos($buffer, "\n", $pos);
     $pos3 = strpos($buffer, "}", $pos2);

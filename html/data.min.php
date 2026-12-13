@@ -7,7 +7,7 @@ declare(strict_types=1);
 /**
  * Data of the website
  *
- * Usage: php data.php, scans ../files and writes ../lib/data.min.js with the collections, the
+ * Usage: php data.min.php, scans ../files and writes ../lib/data.min.js with the collections, the
  * songs (info from the LilyPond header, files, pages) and the latest additions, the date
  * of each song is the first commit that added its folder, or the date of the folder if it
  * is not committed yet
@@ -86,7 +86,11 @@ foreach (glob('files/*') as $dir) {
 // Latest additions: the first commit that added each song folder
 $added = [];
 $time = 0;
-foreach (explode("\n", (string)shell_exec("git -c core.quotepath=off log --diff-filter=A --format=@%at --name-only -- files/")) as $line) {
+exec("git -c core.quotepath=off log --diff-filter=A --format=@%at --name-only -- files/", $history, $status);
+if ($status !== 0) {
+    throw new RuntimeException('Cannot read song history');
+}
+foreach ($history as $line) {
     if (str_starts_with($line, '@')) {
         $time = (int)substr($line, 1);
     } elseif (str_starts_with($line, 'files/')) {
@@ -109,5 +113,6 @@ foreach (array_slice($added, 0, 10, true) as $hash => $time) {
 }
 
 $data = ['cats' => array_values($cats), 'songs' => $songs, 'latest' => $latest];
-file_put_contents('lib/data.min.js', 'const DATA=' . json_encode($data, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . ";\n");
+$json = json_encode($data, JSON_THROW_ON_ERROR | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+file_put_contents("lib/data.min.js", "const DATA=$json;\n");
 echo count($songs) . ' songs, ' . count($cats) . " collections\n";
